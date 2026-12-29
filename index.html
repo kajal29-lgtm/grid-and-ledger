@@ -3,58 +3,384 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Grid &amp; Ledger — Guides &amp; Resources</title>
+  <title>Grid &amp; Ledger — Quiet Templates, Sheets &amp; Tools</title>
   <meta name="description" content="Clean digital templates, simple finance trackers, and lean SaaS tools for solo builders, writers, and freelancers.">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="disclosure-bar">Reader-supported: some links on this page are affiliate links. If you sign up or buy through them, we may earn a commission at no extra cost to you.</div>
-  <div class="wrap">
-    <header class="site-header">
-      <a class="brand" href="index.html"><span class="brand-dot"></span>Grid &amp; Ledger</a>
-      <nav>
-        <a href="index.html">Guides</a>
-        <a href="disclosure.html">Disclosure</a>
+  <header class="topbar">
+  <div class="topbar-inner">
+    <a class="mini-brand" href="index.html">
+      <img class="mini-avatar" src="assets/avatar.jpg" alt="Grid &amp; Ledger mascot">
+      <span>Grid &amp; Ledger</span>
+    </a>
+    <div class="topbar-links">
+      <a href="index.html#templates">Templates</a>
+      <a href="index.html#guides">Guides</a>
+      <a href="disclosure.html">Disclosure</a>
+    </div>
+  </div>
+</header>
+  <section class="header-band">
+    <div class="container banner-wrap">
+      <img class="cover-banner" src="assets/banner.jpg" alt="Sunlit cottage greenhouse and quiet writing desk watercolor banner">
+      <div class="profile-row">
+        <div class="profile-left">
+          <img class="avatar-main" src="assets/avatar.jpg" alt="Grid & Ledger capybara mascot">
+          <div class="profile-meta">
+            <h1 class="profile-name">Grid &amp; Ledger</h1>
+            <p class="profile-sub"><span class="dot-warm"></span> Calm sheets, Notion systems &amp; lean tools</p>
+          </div>
+        </div>
+        <div class="profile-actions">
+          <a class="pill-btn pill-primary" href="#templates" data-jump-tab="templates">Templates</a>
+          <a class="pill-btn pill-soft" href="#guides" data-jump-tab="guides">Guides</a>
+          <a class="pill-icon" href="disclosure.html" title="Affiliate &amp; Editorial Disclosure">···</a>
+        </div>
+      </div>
+      <nav class="tabs-bar" aria-label="Profile sections">
+        <button class="tab-btn active" data-tab="about">About</button>
+        <button class="tab-btn" data-tab="templates">Templates</button>
+        <button class="tab-btn" data-tab="guides">Guides</button>
+        <button class="tab-btn" data-tab="tools">Tools</button>
+        <button class="tab-btn" data-tab="disclosure">Disclosure</button>
       </nav>
-    </header>
-    <main>
-      <section class="hero">
-  <div class="kicker">RESOURCE HUB • @GRIDANDLEDGER</div>
-  <h1>Clean templates, simple finance trackers, and lean digital tools.</h1>
-  <p class="lead">Clean digital templates, simple finance trackers, and lean SaaS tools for solo builders, writers, and freelancers. Every guide starts with what is free or simple first—zero bloat, zero hype.</p>
-</section>
-<h2>Start Here</h2>
-<div class="guide-grid">
-  <a class="guide-card" href="guides/simple-notion-systems.html">
-  <div>
-    <span class="kicker">NOTION &amp; WORKFLOWS</span>
-    <h3>3 Simple Notion Systems That Actually Stick</h3>
-    <p>Skip bloated 40-tab dashboards. Start with three lightweight layouts built for solo writers, researchers, and busy weeks.</p>
+    </div>
+  </section>
+
+  <main class="main-area">
+    <div class="container">
+      <!-- ABOUT TAB (Default Ko-fi 2-column layout) -->
+      <div id="tab-about" class="tab-panel active">
+        <div class="kofi-grid">
+          <aside>
+            <section class="card">
+              <div class="card-head">
+                <h2 class="card-title">Month 1 Starter Kit</h2>
+              </div>
+              <div class="progress-track"><div class="progress-fill" style="width:40%;"></div></div>
+              <p class="progress-note"><strong>40%</strong> of starter library live</p>
+              <p class="progress-sub">Hub live &amp; Week 1 Pins ready — building template #1 next (•‿•)</p>
+            </section>
+
+            <section class="card">
+              <div class="card-head"><h2 class="card-title">About</h2></div>
+              <p class="bio-copy">✦ Clean digital templates, simple finance trackers, and lean SaaS tools for solo builders, writers, and freelancers.</p>
+              <p class="bio-copy">Every guide starts with the free, boring setup that actually works—no bloated 40-tab dashboards or hype subscriptions.</p>
+              <div class="tag-list">
+                <span class="tag">Notion</span>
+                <span class="tag">Spreadsheets</span>
+                <span class="tag">Budgeting</span>
+                <span class="tag">Freelance</span>
+                <span class="tag">Free Guides</span>
+              </div>
+            </section>
+
+            <section class="card">
+              <div class="card-head">
+                <h2 class="card-title">Previews</h2>
+                <button class="card-link" data-jump-tab="templates">View all</button>
+              </div>
+              <div class="gallery-strip">
+                <a href="#templates" data-jump-tab="templates"><img class="gallery-thumb" src="assets/thumb_notion.jpg" alt="Planner illustration"></a>
+                <a href="#templates" data-jump-tab="templates"><img class="gallery-thumb" src="assets/thumb_budget.jpg" alt="Ledger illustration"></a>
+                <a href="#templates" data-jump-tab="templates"><img class="gallery-thumb" src="assets/thumb_freelance.jpg" alt="Dot-grid sheet desk"></a>
+                <a href="#templates" data-jump-tab="templates"><img class="gallery-thumb" src="assets/thumb_stack.jpg" alt="Spiral notebook desk"></a>
+              </div>
+            </section>
+          </aside>
+
+          <div>
+            <section class="card">
+              <div class="card-head">
+                <h2 class="card-title">Featured Free Guides &amp; Templates</h2>
+                <button class="card-link" data-jump-tab="guides">Go to Guides</button>
+              </div>
+              <div class="shop-row">
+  <img class="shop-thumb" src="assets/thumb_budget.jpg" alt="">
+  <div class="shop-info">
+    <p class="shop-title"><a href="guides/personal-finance-trackers.html">Zero-Friction Budget &amp; Freelance Income Tracker Guide</a></p>
+    <p class="shop-meta">Free guide · 10-minute monthly reset</p>
   </div>
-  <div class="card-meta">3 min read · Read guide →</div>
-</a><a class="guide-card" href="guides/personal-finance-trackers.html">
-  <div>
-    <span class="kicker">BUDGET &amp; TRACKERS</span>
-    <h3>Zero-Friction Budget &amp; Freelance Income Trackers</h3>
-    <p>Track cashflow, savings runway, and retainer invoices in 10 minutes a month—using simple spreadsheets and clean digital tools.</p>
+  <a class="badge-pill badge-live" href="guides/personal-finance-trackers.html">Free guide</a>
+</div><div class="shop-row">
+  <img class="shop-thumb" src="assets/thumb_notion.jpg" alt="">
+  <div class="shop-info">
+    <p class="shop-title"><a href="guides/simple-notion-systems.html">3 Simple Notion Systems (Without 40-Tab Bloat)</a></p>
+    <p class="shop-meta">Free guide · Inbox, Active Week &amp; Library</p>
   </div>
-  <div class="card-meta">3 min read · Read guide →</div>
-</a><a class="guide-card" href="guides/solo-creator-digital-stack.html">
-  <div>
-    <span class="kicker">FREELANCE &amp; SAAS STACK</span>
-    <h3>The Lean Digital Stack for Solo Writers &amp; Freelancers</h3>
-    <p>Build a clean portfolio, deliver client work, and sell digital templates without stacking five monthly subscriptions.</p>
+  <a class="badge-pill badge-live" href="guides/simple-notion-systems.html">Free guide</a>
+</div><div class="shop-row">
+  <img class="shop-thumb" src="assets/thumb_freelance.jpg" alt="">
+  <div class="shop-info">
+    <p class="shop-title"><a href="guides/solo-creator-digital-stack.html">The Lean Digital Stack for Solo Writers &amp; Builders</a></p>
+    <p class="shop-meta">Free guide · Start at $0–$19/yr</p>
   </div>
-  <div class="card-meta">3 min read · Read guide →</div>
-</a>
+  <a class="badge-pill badge-live" href="guides/solo-creator-digital-stack.html">Free guide</a>
 </div>
-      
-    </main>
-    <footer class="site-footer">
-      <p><strong>Grid &amp; Ledger</strong> (@gridandledger) · Digital templates, trackers &amp; lean tools.</p>
-      <p>Digital tools and templates only—no physical retail partnerships. Always verify current pricing and free tiers directly on each provider&#x27;s site.</p>
-      <p><a href="disclosure.html">Full Affiliate &amp; Editorial Disclosure</a></p>
-    </footer>
+            </section>
+
+            <section class="card">
+              <div class="intro-bubble">
+                <img class="intro-avatar" src="assets/avatar.jpg" alt="Capybara mascot">
+                <div>
+                  <p style="margin:0; font-weight:800; font-size:0.96rem;">Welcome to Grid &amp; Ledger</p>
+                  <p style="margin:5px 0 12px; font-size:0.9rem; color:var(--muted);">No login, no popups, no fake "4.1K sold" counters. Browse the free sheets and guides first—downloadable paid templates will be added once they're actually tested.</p>
+                  <a class="pill-btn pill-outline" href="#tools" data-jump-tab="tools">Browse Recommended Tools</a>
+                </div>
+              </div>
+            </section>
+
+            <section class="card">
+              <div class="card-head">
+                <h2 class="card-title">Build Log</h2>
+              </div>
+              <div class="feed-item">
+                <span class="feed-dot">01</span>
+                <div>
+                  <p class="feed-title">New cottage-garden storefront launched</p>
+                  <p class="feed-body">Dec 29, 2026 · Rebuilt Grid &amp; Ledger around a calm capybara desk mascot and clean tab layout.</p>
+                </div>
+              </div>
+              <div class="feed-item">
+                <span class="feed-dot">02</span>
+                <div>
+                  <p class="feed-title">Week 1 Pinterest pack ready (6 raw pins + 4-card carousel)</p>
+                  <p class="feed-body">Dec 29, 2026 · Focused on real spreadsheet math, crossed-out budget rows, and a $0 starter setup.</p>
+                </div>
+              </div>
+              <div class="feed-item">
+                <span class="feed-dot">03</span>
+                <div>
+                  <p class="feed-title">Next: Claim domain &amp; publish first copy-ready template</p>
+                  <p class="feed-body">Adding verified tool links only after review and real testing.</p>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+
+      <!-- TEMPLATES TAB -->
+      <div id="tab-templates" class="tab-panel">
+        <div class="disclosure-note">Most items here start as free, copy-ready guides while standalone downloadable templates are being packaged.</div>
+        <div class="grid-cards">
+          <article class="template-card">
+  <img src="assets/thumb_budget.jpg" alt="">
+  <div class="template-card-body">
+    <h3 class="card-title">Simple 50/30/20 &amp; Runway Sheet</h3>
+    <p>A plain 4-column starter sheet for tracking cash received, fixed bills, and tax reserve.</p>
+    <div style="margin-top:6px;">
+      <a class="badge-pill badge-live" href="guides/personal-finance-trackers.html">Free guide</a>
+    </div>
   </div>
+</article><article class="template-card">
+  <img src="assets/thumb_notion.jpg" alt="">
+  <div class="template-card-body">
+    <h3 class="card-title">Calm Writer &amp; Research Hub</h3>
+    <p>Minimal 3-page Notion layout designed for solo writers, readers, and thinkers.</p>
+    <div style="margin-top:6px;">
+      <a class="badge-pill badge-live" href="guides/simple-notion-systems.html">Free guide</a>
+    </div>
+  </div>
+</article><article class="template-card">
+  <img src="assets/thumb_freelance.jpg" alt="">
+  <div class="template-card-body">
+    <h3 class="card-title">Freelancer Invoice &amp; Client Log</h3>
+    <p>No-aesthetic tracker for retainers, pending invoices, and +7 day follow-ups.</p>
+    <div style="margin-top:6px;">
+      <a class="badge-pill badge-soon" href="guides/personal-finance-trackers.html">In build</a>
+    </div>
+  </div>
+</article><article class="template-card">
+  <img src="assets/thumb_stack.jpg" alt="">
+  <div class="template-card-body">
+    <h3 class="card-title">Lean Solo Builder Tool Checklist</h3>
+    <p>Honest upgrade order—what stays free on Day 1 and what waits until client #1 pays.</p>
+    <div style="margin-top:6px;">
+      <a class="badge-pill badge-live" href="guides/solo-creator-digital-stack.html">Free guide</a>
+    </div>
+  </div>
+</article>
+        </div>
+      </div>
+
+      <!-- GUIDES TAB -->
+      <div id="tab-guides" class="tab-panel">
+        <div class="disclosure-note">Reader-supported: some links on this page are affiliate links. If you sign up or buy through them, we may earn a commission at no extra cost to you.</div>
+        <div class="grid-cards">
+          <article class="template-card">
+  <img src="assets/thumb_notion.jpg" alt="">
+  <div class="template-card-body">
+    <span class="tag" style="align-self:flex-start;">NOTION &amp; WORKFLOWS</span>
+    <h3 class="card-title">3 Simple Notion Systems That Actually Stick</h3>
+    <p>Skip bloated 40-tab dashboards. Start with three lightweight layouts built for solo writers, researchers, and busy weeks.</p>
+    <div style="margin-top:6px;">
+      <a class="badge-pill badge-live" href="guides/simple-notion-systems.html">Read (3 min read)</a>
+    </div>
+  </div>
+</article><article class="template-card">
+  <img src="assets/thumb_budget.jpg" alt="">
+  <div class="template-card-body">
+    <span class="tag" style="align-self:flex-start;">BUDGET &amp; TRACKERS</span>
+    <h3 class="card-title">Zero-Friction Budget &amp; Freelance Income Trackers</h3>
+    <p>Track cashflow, savings runway, and retainer invoices in 10 minutes a month—using simple spreadsheets and clean digital tools.</p>
+    <div style="margin-top:6px;">
+      <a class="badge-pill badge-live" href="guides/personal-finance-trackers.html">Read (3 min read)</a>
+    </div>
+  </div>
+</article><article class="template-card">
+  <img src="assets/thumb_stack.jpg" alt="">
+  <div class="template-card-body">
+    <span class="tag" style="align-self:flex-start;">FREELANCE &amp; SAAS STACK</span>
+    <h3 class="card-title">The Lean Digital Stack for Solo Writers &amp; Freelancers</h3>
+    <p>Build a clean portfolio, deliver client work, and sell digital templates without stacking five monthly subscriptions.</p>
+    <div style="margin-top:6px;">
+      <a class="badge-pill badge-live" href="guides/solo-creator-digital-stack.html">Read (3 min read)</a>
+    </div>
+  </div>
+</article>
+        </div>
+      </div>
+
+      <!-- TOOLS TAB -->
+      <div id="tab-tools" class="tab-panel">
+        <div class="disclosure-note">Reader-supported: some links on this page are affiliate links. If you sign up or buy through them, we may earn a commission at no extra cost to you. Pending partner links show as "Coming soon" instead of broken URLs.</div>
+        <section class="card"><div class="card-head"><h2 class="card-title">Workspace &amp; Template Tools</h2></div><div class="shop-row">
+  <div class="shop-info">
+    <p class="shop-title">Solo Writer &amp; Research Hub (Free Starter Template)</p>
+    <p class="shop-meta">Your own product slot · Gumroad / Lemon Squeezy · Free / $9 upgrade</p>
+    <p style="margin:5px 0 0; font-size:0.86rem; color:var(--ink);">Build once: Inbox → Notes → Drafts → Published tracker. Highest long-term margin on Pinterest because you own the customer email.</p>
+  </div>
+  <span class="badge-pill badge-soon">Coming soon</span>
+</div><div class="shop-row">
+  <div class="shop-info">
+    <p class="shop-title">Notion (All-in-One Workspace)</p>
+    <p class="shop-meta">Free personal plan · Paid Plus/Business · Free / Paid</p>
+    <p style="margin:5px 0 0; font-size:0.86rem; color:var(--ink);">Pairs naturally with every Notion template pin you publish. Verify PartnerStack approval terms before adding your link.</p>
+  </div>
+  <span class="badge-pill badge-soon">Coming soon</span>
+</div><div class="shop-row">
+  <div class="shop-info">
+    <p class="shop-title">ClickUp (Task &amp; Project Tracker)</p>
+    <p class="shop-meta">Recurring SaaS affiliate option · Free / Paid</p>
+    <p style="margin:5px 0 0; font-size:0.86rem; color:var(--ink);">Strong global search intent for freelancers and small remote teams looking for deadline + client trackers.</p>
+  </div>
+  <span class="badge-pill badge-soon">Coming soon</span>
+</div><div class="shop-row">
+  <div class="shop-info">
+    <p class="shop-title">Canva (Template &amp; Visual Builder)</p>
+    <p class="shop-meta">Freemium · Pro design features · Free / Pro</p>
+    <p style="margin:5px 0 0; font-size:0.86rem; color:var(--ink);">Huge Pinterest demand for editable resume, planner, and social media template links.</p>
+  </div>
+  <span class="badge-pill badge-soon">Coming soon</span>
+</div></section><section class="card"><div class="card-head"><h2 class="card-title">Trackers &amp; Digital Storefronts</h2></div><div class="shop-row">
+  <div class="shop-info">
+    <p class="shop-title">Simple 50/30/20 Monthly Budget Sheet</p>
+    <p class="shop-meta">Your own product slot · Google Sheets / Excel · Free / $7</p>
+    <p style="margin:5px 0 0; font-size:0.86rem; color:var(--ink);">One of the highest-volume evergreen searches on global Pinterest—keep it clean, single-currency toggle, zero bloat.</p>
+  </div>
+  <span class="badge-pill badge-soon">Coming soon</span>
+</div><div class="shop-row">
+  <div class="shop-info">
+    <p class="shop-title">Freelancer Income, Invoice &amp; Runway Tracker</p>
+    <p class="shop-meta">Your own product slot · Notion or Sheets · $12–$19</p>
+    <p style="margin:5px 0 0; font-size:0.86rem; color:var(--ink);">Targets freelancers &amp; ghostwriters tracking monthly retainers, pending invoices, and quarterly savings buffer.</p>
+  </div>
+  <span class="badge-pill badge-soon">Coming soon</span>
+</div><div class="shop-row">
+  <div class="shop-info">
+    <p class="shop-title">beehiiv / Kit (Newsletter &amp; Monetization Stack)</p>
+    <p class="shop-meta">Global creator email platform · Free / Paid</p>
+    <p style="margin:5px 0 0; font-size:0.86rem; color:var(--ink);">Recurring SaaS affiliate potential when pairing finance/writer templates with an email list setup guide.</p>
+  </div>
+  <span class="badge-pill badge-soon">Coming soon</span>
+</div><div class="shop-row">
+  <div class="shop-info">
+    <p class="shop-title">Dodo Payments / Lemon Squeezy (Sell Templates Globally)</p>
+    <p class="shop-meta">Merchant of Record for digital products · Pay-per-sale</p>
+    <p style="margin:5px 0 0; font-size:0.86rem; color:var(--ink);">Check current India seller eligibility and partner commission terms before linking—ideal for selling USD templates globally.</p>
+  </div>
+  <span class="badge-pill badge-soon">Coming soon</span>
+</div></section><section class="card"><div class="card-head"><h2 class="card-title">Lean Solo Builder Stack</h2></div><div class="shop-row">
+  <div class="shop-info">
+    <p class="shop-title">Carrd (Minimal One-Page Portfolio / Bio Site)</p>
+    <p class="shop-meta">Ultra-lean freelancer landing pages · Free / $19 yr</p>
+    <p style="margin:5px 0 0; font-size:0.86rem; color:var(--ink);">Easy impulse upgrade for writers, freelancers, and side-hustlers who just need a clean one-page site fast.</p>
+  </div>
+  <span class="badge-pill badge-soon">Coming soon</span>
+</div><div class="shop-row">
+  <div class="shop-info">
+    <p class="shop-title">Hostinger (Custom Domain &amp; Site Hosting)</p>
+    <p class="shop-meta">High-CPA hosting affiliate · Paid</p>
+    <p style="margin:5px 0 0; font-size:0.86rem; color:var(--ink);">Only recommend when readers need full WordPress/custom-domain hosting beyond free GitHub Pages or Carrd.</p>
+  </div>
+  <span class="badge-pill badge-soon">Coming soon</span>
+</div><div class="shop-row">
+  <div class="shop-info">
+    <p class="shop-title">Grammarly (Editing &amp; Clarity Assistant)</p>
+    <p class="shop-meta">High-intent writing SaaS · Free / Pro</p>
+    <p style="margin:5px 0 0; font-size:0.86rem; color:var(--ink);">Matches global searches for freelance writing tools, client editing checklists, and resume polish.</p>
+  </div>
+  <span class="badge-pill badge-soon">Coming soon</span>
+</div><div class="shop-row">
+  <div class="shop-info">
+    <p class="shop-title">Zoho Workplace (Lean Client Email &amp; Docs)</p>
+    <p class="shop-meta">Budget-friendly business suite · Free / Paid</p>
+    <p style="margin:5px 0 0; font-size:0.86rem; color:var(--ink);">Clean option for solo freelancers moving from personal Gmail to a custom domain email.</p>
+  </div>
+  <span class="badge-pill badge-soon">Coming soon</span>
+</div></section>
+      </div>
+
+      <!-- DISCLOSURE TAB -->
+      <div id="tab-disclosure" class="tab-panel">
+        <section class="card" style="max-width:740px;">
+          <h2 class="card-title" style="font-size:1.25rem; margin-bottom:10px;">Affiliate &amp; Editorial Disclosure</h2>
+          <p class="bio-copy">Some outbound links in our guides and Tools tab are affiliate links. If you sign up or buy through them, we may earn a small referral commission at zero extra cost to you.</p>
+          <p class="bio-copy">We keep free alternatives front and center and avoid fake sales counts, countdown timers, or fabricated reviews.</p>
+          <p class="bio-copy"><strong>Scope note:</strong> Digital tools and templates only—no physical retail partnerships. Always verify current pricing and free tiers directly on each provider&#x27;s site.</p>
+          <p class="bio-copy" style="color:var(--muted);">Questions: REPLACE_WITH_YOUR_EMAIL</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+  <div class="footer-inner">
+    <span>© 2026 Grid &amp; Ledger · Calm sheets, templates &amp; lean tools</span>
+    <div class="footer-links">
+      <a href="index.html#guides">Guides</a>
+      <a href="index.html#tools">Tools</a>
+      <a href="disclosure.html">Affiliate Disclosure</a>
+    </div>
+  </div>
+</footer>
+  <script>
+(function() {
+  const btns = document.querySelectorAll('.tab-btn');
+  const panels = document.querySelectorAll('.tab-panel');
+  function showTab(id) {
+    const valid = Array.from(panels).some(p => p.id === 'tab-' + id);
+    const target = valid ? id : 'about';
+    btns.forEach(b => b.classList.toggle('active', b.dataset.tab === target));
+    panels.forEach(p => p.classList.toggle('active', p.id === 'tab-' + target));
+    if (history.replaceState) {
+      history.replaceState(null, '', target === 'about' ? location.pathname : '#' + target);
+    }
+  }
+  btns.forEach(b => b.addEventListener('click', () => showTab(b.dataset.tab)));
+  document.querySelectorAll('[data-jump-tab]').forEach(el => {
+    el.addEventListener('click', (e) => {
+      e.preventDefault();
+      showTab(el.dataset.jumpTab);
+      window.scrollTo({ top: 220, behavior: 'smooth' });
+    });
+  });
+  const hash = (location.hash || '').replace('#', '').toLowerCase();
+  if (hash) showTab(hash);
+})();
+</script>
+
 </body>
 </html>
